@@ -1,16 +1,42 @@
-# React + Vite
+# 🛍 Bev’s Market - React Shopping App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, futuristic grocery shopping app built with React and useState.  
+The app features dark mode, a shopping cart system, and category filtering with a clean neon-purple UI theme.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+### Dark Mode Toggle
+- Switch between light and dark themes
+- Dynamic UI updates with smooth styling changes
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Add to Cart
+- Add items from the product list into your cart
+- Cart updates instantly with messages like:
+  - "Milk is in your cart."
 
-## Expanding the ESLint configuration
+### Category Filtering
+- Filter products by category (Fruit, Dairy, Bakery, etc.)
+- Instantly updates visible products
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Modern UI Design
+- Purple → Indigo gradient theme
+- Neon-inspired accents (medium glow)
+- Rounded futuristic cards
+- Emoji-enhanced product display
+- Smooth hover animations
+- Slide-in cart sidebar
+
+---
+
+## Tech Stack
+
+- React
+- useState Hook
+- JavaScript (ES6+)
+- CSS (custom styling, no frameworks)
+
+---
+
+## Project Structure
