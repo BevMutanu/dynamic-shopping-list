@@ -11,5 +11,15 @@ export default {
     "**/__tests__/**/*.[jt]s?(x)",
     "**/?(*.)+(spec|test).[jt]s?(x)"
   ],
-  setupFilesAfterEnv: ["<rootDir>/setupTests.js"]
+  setupFilesAfterEnv: ["<rootDir>/setupTests.js"],
+  reporters: [
+    "default",
+    [
+      "jest-junit",
+      {
+        outputDirectory: ".",
+        outputName: "junit.xml"
+      }
+    ]
+  ]
 };

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="4" failures="0" errors="0" time="1.222">
+  <testsuite name="Bev’s Market - Extra UI Tests" errors="0" failures="0" skipped="0" timestamp="2026-05-17T17:47:17" time="0.849" tests="4">
+    <testcase classname="Bev’s Market - Extra UI Tests renders app title correctly" name="Bev’s Market - Extra UI Tests renders app title correctly" time="0.078">
+    </testcase>
+    <testcase classname="Bev’s Market - Extra UI Tests dark mode toggle changes button text" name="Bev’s Market - Extra UI Tests dark mode toggle changes button text" time="0.021">
+    </testcase>
+    <testcase classname="Bev’s Market - Extra UI Tests adds item to cart correctly" name="Bev’s Market - Extra UI Tests adds item to cart correctly" time="0.012">
+    </testcase>
+    <testcase classname="Bev’s Market - Extra UI Tests filters products by category" name="Bev’s Market - Extra UI Tests filters products by category" time="0.032">
+    </testcase>
+  </testsuite>
+</testsuites>
