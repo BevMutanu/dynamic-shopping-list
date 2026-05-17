@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Quicksand", sans-serif;
+}
+
+/* Background Themes */
+.light-mode {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #f5e6ff, #e6f0ff);
+  color: #2a2a2a;
+}
+
+.dark-mode {
+  min-height: 100vh;
+  padding: 20px;
+  background: linear-gradient(135deg, #0b0f2f, #1a0b2e);
+  color: #f2eaff;
+}
+
+/* Header / Logo */
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #a855f7, #4f46e5);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 10px rgba(168, 85, 247, 0.3);
+}
+
+/* Buttons */
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin: 5px;
+  background: #a855f7;
+  color: white;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(168, 85, 247, 0.2);
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(168, 85, 247, 0.4);
+}
+
+/* Select Dropdown (Category Filter) */
+select {
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px solid #c084fc;
+  background: #f5f3ff;
+  margin: 10px 0;
+  outline: none;
+}
+
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Product Card */
+.product-card {
+  background: rgba(255, 255, 255, 0.7);
+  padding: 15px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.dark-mode .product-card {
+  background: rgba(30, 20, 60, 0.6);
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(168, 85, 247, 0.3);
+}
+
+/* Cart Sidebar */
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px;
+  height: 100%;
+  padding: 20px;
+  background: rgba(20, 10, 40, 0.95);
+  color: white;
+  transform: translateX(0);
+  transition: all 0.4s ease;
+  box-shadow: -5px 0 20px rgba(0,0,0,0.3);
+}
+
+/* Cart Item Card */
+.cart-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* Empty Cart */
+.empty-cart {
+  opacity: 0.8;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+/* Cart Badge Animation */
+@keyframes bounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+.cart-badge {
+  display: inline-block;
+  background: #a855f7;
+  color: white;
+  border-radius: 50%;
+  padding: 4px 8px;
+  font-size: 12px;
+  margin-left: 5px;
+  animation: bounce 0.4s ease;
+}
